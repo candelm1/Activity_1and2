@@ -1,0 +1,42 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m" controllerName="exerciseone.controller.exerciseone">
+    <Page id="page" title="{i18n>title}">
+    <content>        
+        <VBox >
+            <HBox alignItems="Center" justifyContent="Center">
+            <Label text="Name" width="100px" />
+            <Input id="inp_name" width="400px" />
+            </HBox>
+
+            <HBox alignItems="Center" justifyContent="Center">
+            <Label text="Street/No" width="100px"/>
+            <Input id="inp_street" width="300px" />
+            <Input id="inp_no" width="100px" />
+            </HBox>
+
+            <HBox alignItems="Center" justifyContent="Center">
+            <Label text="Zip code/City" width="100px"/>
+            <Input id="inp_zip" width="100px"/>
+            <Input id="inp_city" width="300px" />
+            </HBox>
+
+            <HBox alignItems="Center" justifyContent="Center">
+            <Label text="Country" width="100px" />
+            <Select id="sel_country" width="400px" >
+                <items>
+                    <core:Item key="" text=""/>
+                    <core:Item key="UK" text="England"/>
+                    <core:Item key="DE" text="Germany"/>
+                    <core:Item key="US" text="United States"/>
+                    <core:Item key="PH" text="Philippines"/>                                                        
+                </items>
+            </Select>
+            </HBox>
+
+            <HBox displayInline="true" direction="RowReverse">
+            <Button text="Save" type="Emphasized" press="onSave"/>
+            <Button text="Clear" type="Default" press="onClear"/>
+            </HBox>
+        </VBox>     
+    </content>
+    </Page>
+</mvc:View>
