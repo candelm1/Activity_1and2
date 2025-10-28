@@ -17,7 +17,7 @@ sap.ui.define([
         const country = this.byId("sel_country").getSelectedItem().getText();
 
         // Show message 
-        sap.m.MessageToast.show(`Saved: Name-${name}, Street-${street} ${number}, Zip-${zip} ${city}, Country-${country}`); 
+        sap.m.MessageToast.show(`Saved: Name-${name}, Street/No-${street}/${number}, Zip/City-${zip}/${city}, Country-${country}`); 
         },
         
         onClear: function () 
